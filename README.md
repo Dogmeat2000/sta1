@@ -7,4 +7,4 @@
 6. [Assignment 6: Categorical Data and Chi-Square Analysis](assignment6/assignment6.ipynb)
 
 ## Group project:
-6. [Assignment 6: Categorical Data and Chi-Square Analysis](group-project/assignment6.ipynb)
+6. [Group Project](group-project/group-project.ipynb)
